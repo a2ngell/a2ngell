@@ -3,8 +3,6 @@
 </a>
 
 <p align="center">
-  <a href="https://a2ngell.github.io/"><strong>Move the eyes ↗</strong></a>
-  &nbsp; · &nbsp;
   <a href="https://github.com/a2ngell?tab=repositories">Repositories</a>
   &nbsp; · &nbsp;
   <a href="https://discord.gg/TnbhTy8vjx">Discord</a>
