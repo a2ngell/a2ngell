@@ -14,7 +14,7 @@
 
 ## Hey, I'm Dark.
 
-I build game scripts, translation tools and interactive art. The eyes above are drawn one character at a time on a 233 × 44 grid. On [my site](https://a2ngell.github.io/), they follow your cursor and blink when you tap.
+I build game scripts, translation tools and interactive art.
 
 ### Selected work
 
